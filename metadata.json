@@ -1,0 +1,6 @@
+{
+  "name": "Cyberpunk Shooter",
+  "description": "A high-octane 2D side-scrolling cyberpunk shooter game with dynamic lights, gun upgrades, fast movement, and intense boss battles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

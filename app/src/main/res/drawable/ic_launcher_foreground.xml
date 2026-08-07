@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Stylized Glowing Cyberpunk Shield Logo -->
+    <path
+        android:fillColor="#1C0F35"
+        android:pathData="M 34,24 L 74,24 L 84,48 L 54,84 L 24,48 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#FF006C" />
+
+    <!-- Outer glowing neon border stroke -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M 36,26 L 72,26 L 81,47 L 54,81 L 27,47 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#00EDFF" />
+
+    <!-- Cyberpunk Crosshair circle center -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,46m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FF006C" />
+
+    <!-- Dynamic Neon Target Lines -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M 54,28 L 54,36 M 54,56 L 54,64 M 36,46 L 44,46 M 64,46 L 72,46"
+        android:strokeWidth="1.8"
+        android:strokeColor="#00EDFF" />
+
+    <!-- Center active particle -->
+    <path
+         android:fillColor="#00FF88"
+         android:pathData="M54,46m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+
+    <!-- Bottom glowing engine spark elements -->
+    <path
+        android:fillColor="#00FF88"
+        android:pathData="M 48,72 L 54,82 L 60,72 Z" />
+</vector>
